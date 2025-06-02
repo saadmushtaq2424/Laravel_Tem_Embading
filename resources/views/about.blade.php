@@ -1,0 +1,44 @@
+@extends('layout.main')
+
+@push('title')
+  <title>About us</title>
+@endpush
+
+@section('content_area')
+
+  <!-- about section -->
+  <section class="about_section layout_padding">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-10 ml-auto pr-0">
+          <div class="about_container">
+            <div class="row">
+              <div class="col-lg-3 col-md-5">
+                <div class="detail-box">
+                  <div class="heading_container">
+                    <h2>
+                      About Class
+                    </h2>
+                  </div>
+                  <p>
+                    iusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris iusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipnisi ut aliquipiusmod tempor incididunt ut labore et
+                  </p>
+                  <hr />
+                  <a href="#">
+                    Read More
+                  </a>
+                </div>
+              </div>
+              <!-- Optional: Add image or content here if needed -->
+              {{-- <div class="col-lg-6">
+                <img src="{{ asset('assets/images/about-img.jpg') }}" alt="About Image">
+              </div> --}}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end about section -->
+
+@endsection
